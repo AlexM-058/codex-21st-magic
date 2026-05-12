@@ -1,0 +1,33 @@
+{
+  "name": "codex-21st-magic",
+  "version": "0.1.0",
+  "description": "Install the 21st.dev Magic MCP server into OpenAI Codex.",
+  "type": "module",
+  "bin": {
+    "codex-21st-magic": "bin/codex-21st-magic.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/codex-21st-magic.js doctor"
+  },
+  "keywords": [
+    "codex",
+    "mcp",
+    "model-context-protocol",
+    "21st.dev",
+    "magic",
+    "ui"
+  ],
+  "author": "Alexandru Tarita",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
